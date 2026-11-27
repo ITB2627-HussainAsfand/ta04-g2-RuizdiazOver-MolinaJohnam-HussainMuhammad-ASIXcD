@@ -35,7 +35,8 @@ playwright install chromium
 ### Un cop tenim totes les dependències instal·lades, podem executar el programa amb la següent comanda:
 
 ```
-.venv/bin/python forms.py "URL_DEL_FORMULARI" -n 10 -t 3
+cd EnviarRespostes
+.venv/bin/python ScriptResposteAuto.py "URL_DEL_FORMULARI" -n 10 -t 3
 ```
 ### No fa falta executar aixo:
 ```
@@ -46,14 +47,14 @@ URL	Adreça del formulari de Google Forms
 -t	Nivell de variació de les dades generades (1-3)
 
 💡 Exemple d'execució:
-.venv/bin/python forms.py "URL_DEL_FORMULARI" -n 10 -t 3
+.venv/bin/python ScriptResposteAuto.py https://forms.gle/r1wy7rHwifWtjucHA -n 10 -t 3
 ```
 
 # Aquesta comanda configura:
 
 📊 10 respostes de prova.
 
-⚙️ Nivell 3 de variació de les dades.
+⚙️ Nivell 3 de variació de trolleig.
 
 ⚠️ 3. Notes importants
 Comprova que l'entorn virtual estigui activat abans d'executar el projecte.
