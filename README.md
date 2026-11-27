@@ -36,9 +36,13 @@ playwright install chromium
 
 ```
 cd EnviarRespostes
-.venv/bin/python ScriptResposteAuto.py "URL_DEL_FORMULARI" -n 10 -t 3
+```
+### Comanda per fer ho interactuada ment:
+```
+.venv/bin/python ScriptResposteAuto.py 
 ```
 ### No fa falta executar aixo:
+### Exemple de comanda completa (no interactuada):
 ```
 📝 Paràmetres disponibles
 Paràmetre	Descripció
